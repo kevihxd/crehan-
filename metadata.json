@@ -1,0 +1,6 @@
+{
+  "name": "Centro de Rehabilitación Neurológica C.REHA.N",
+  "description": "Sitio web interactivo y profesional de rehabilitación neurológica con especialidades, tratamientos, agenda de citas, guía de transporte, testimonios y recomendador clínico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
